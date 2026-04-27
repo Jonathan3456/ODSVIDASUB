@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>ODS 14</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>ODS 14: Vida Submarina</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="ods.html">ODS</a>
+        <a href="quienes.html">Quiénes somos</a>
+    </nav>
+</header>
+
+<section class="ods-container">
+
+    <!-- TARJETA PRINCIPAL -->
+    <div class="main-card">
+        <img src="img1.jpg" class="main-img">
+
+        <div class="main-text">
+            <h2>¿Qué es el ODS 14?</h2>
+            <p>
+                Busca conservar y utilizar sosteniblemente los océanos,
+                mares y recursos marinos.
+            </p>
+        </div>
+    </div>
+
+    <!-- MINI TARJETAS -->
+    <div class="mini-cards">
+        <div class="mini-card">🌊 Reducir contaminación</div>
+        <div class="mini-card">🐠 Proteger ecosistemas</div>
+        <div class="mini-card">🚫 Regular pesca</div>
+    </div>
+
+    <!-- TARJETA GRANDE -->
+    <div class="info-card">
+        <h2>Importancia</h2>
+        <p>
+            Los océanos producen más del 50% del oxígeno del planeta
+            y son esenciales para la vida.
+        </p>
+
+        <button onclick="mostrarDato()" class="btn">
+            Ver dato interesante
+        </button>
+
+        <p id="dato"></p>
+    </div>
+
+</section>
+
+<script>
+function mostrarDato() {
+    document.getElementById("dato").innerText =
+    "🌍 El océano absorbe alrededor del 30% del CO₂ del mundo.";
+}
+</script>
+
+</body>
+</html>
